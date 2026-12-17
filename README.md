@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0268-missing-number) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0338-counting-bits) |
 ## Greedy
@@ -171,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
