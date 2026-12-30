@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0238-product-of-array-except-self](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0074-search-a-2d-matrix](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0867-transpose-matrix](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
@@ -228,4 +230,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Bhupendra-04/leetcode-solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
